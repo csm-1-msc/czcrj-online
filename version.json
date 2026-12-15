@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
+  "versionCode": 15,
+  "versionName": "2.4",
   "apkUrl": "czcrj.apk",
-  "notes": "在线问答 + 自动更新"
+  "notes": "修复自动安装路径"
 }
